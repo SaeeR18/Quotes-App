@@ -22,3 +22,6 @@ EXPOSE 8000
 
 # Run the Java application when the container starts
 CMD ["java", "Main"]
+
+#This is my command statement
+print("Hello World")

@@ -19,6 +19,7 @@ This project is a simple Java-based HTTP server that serves random motivational 
 1. Clone the repository:
    ```sh
    git clone https://github.com/LondheShubham153/java-quotes-app.git
+
    cd java-quotes-app
    ```
 2. Ensure `quotes.txt` exists in the project directory and contains quotes (one per line).
@@ -63,6 +64,4 @@ To customize the quotes, edit `quotes.txt` and restart the application. Each quo
 This project is licensed under the MIT License.
 
 ## Author
-[TrainWithShubham](https://github.com/LondheShubham153)
-
-
+Saee Raut
